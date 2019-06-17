@@ -11,9 +11,9 @@ Bicycles tooling around the city with billboards connected to them will create a
 
 **A Tool for advertisement**
 
-Adding an apparent component to the hoarding can facilitate to get it noticed . for instance, a wrench that holds up an ad stands out for a construction company or mechanic. A car hanging off of the side of the signboard provides a memorable ad for a car business or insurer. a large pan could be a good attention-grabber for a home merchandise store. promote brand awareness for the clients and reach a high frequency of customers through cost-effective billboards.
+Adding an apparent component to the hoarding can facilitate to get it noticed . for instance, a wrench that holds up an ad stands out for a construction company or mechanic. A car hanging off of the side of the signboard provides a memorable ad for a car business or insurer. a large pan could be a good attention-grabber for a home merchandise store. creative outdoor advertising companies in Telangana promote brand awareness for the clients and reach a high frequency of customers through cost-effective billboards.
 
- **Infuse Color**
+**Infuse Color**
 
 Effective hoarding design ought to contain colors that set it with the exception of its surroundings. A neutral background will facilitate the message to be more legible and better developed. On the other hand, a black-and-white style will create contrast which can be noticeable.
 
